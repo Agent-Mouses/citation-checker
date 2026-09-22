@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Backups
+*.bak*
+
+# Generated citation-check reports (execution output)
+*_report.md
+
